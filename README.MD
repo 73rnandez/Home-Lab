@@ -197,22 +197,11 @@ systemctl enable --now alloy && systemctl is-active alloy
 
 
 ## 📸 Screenshots & Lab Build
+https://github.com/73rnandez/Home-Lab/blob/main/R2D2a.png?raw=true
+https://github.com/73rnandez/Home-Lab/blob/main/R2D2b.png?raw=true
+https://github.com/73rnandez/Home-Lab/blob/main/Proxmoxhome.png?raw=true
+https://github.com/73rnandez/Home-Lab/blob/main/Addguardhome.png?raw=true
 
-| Physical Rolling Rack Build | Rear Power & Cable Management |
-| :---: | :---: |
-| ![Rack Front](docs/images/rack-front.jpg) | ![Rack Rear](docs/images/rack-rear.jpg) |
-
-| Proxmox VE  Node Overview | Cisco Switch VLANs |
-| :---: | :---: |
-| ![Proxmox Overview](docs/images/proxmox-node.png) | ![Cisco VLANs](docs/images/cisco-vlans.png) |
-
-| Cisco Guest Wi-Fi ACL & DHCP | CrowdSec Firewall Bouncer Metrics |
-| :---: | :---: |
-| ![Cisco ACL](docs/images/cisco-acl.png) | ![CrowdSec Metrics](docs/images/crowdsec-metrics.png) |
-
-| Grafana Logs Drilldown (SIEM) |
-| :---: |
-| ![Grafana Logs](docs/images/grafana-logs.png) |
 
 ---
 ## 🔧 Lessons Learned & Troubleshooting
