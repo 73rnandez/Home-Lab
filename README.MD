@@ -1,6 +1,6 @@
 # 🏠 Home Lab & Self-Hosted Infrastructure
 
-A compact, home lab running  **Proxmox VE** on an HP EliteDesk Mini PC paired with a TerraMaster Pro NAS and Cisco Managed Switch, engineered for enterprise network segmentation, Zero Trust remote access, SIEM-style log monitoring, coupled with self-hosted AI & media services.
+Self-hosted Proxmox VE home lab engineered with Cisco VLAN segmentation, Zero Trust remote access (Twingate), CrowdSec IPS, and Loki/Grafana SIEM monitoring.
 
 ---
 ## 🎯 Goals
