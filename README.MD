@@ -197,10 +197,35 @@ systemctl enable --now alloy && systemctl is-active alloy
 
 
 ## 📸 Screenshots & Lab Build
-|https://github.com/73rnandez/Home-Lab/blob/main/R2D2a.png?raw=true|
-|https://github.com/73rnandez/Home-Lab/blob/main/R2D2b.png?raw=true|
-|https://github.com/73rnandez/Home-Lab/blob/main/Proxmoxhome.png?raw=true|
-|https://github.com/73rnandez/Home-Lab/blob/main/Addguardhome.png?raw=true|
+
+### Hardware & Physical Setup
+![Homelab Hardware Front](https://github.com/73rnandez/Home-Lab/blob/main/R2D2a.png?raw=true)
+![Homelab Hardware Interior](https://github.com/73rnandez/Home-Lab/blob/main/R2D2b.png?raw=true)
+
+### Network Engineering & Packet Tracer
+![Cisco VLAN Configuration](https://github.com/73rnandez/Home-Lab/blob/main/Cisco%20Vlan.JPG?raw=true)
+![Cisco Spanning Tree Protocol](https://github.com/73rnandez/Home-Lab/blob/main/Cisco%20STP.png?raw=true)
+![Cisco Access Control Lists](https://github.com/73rnandez/Home-Lab/blob/main/Cisco%20ACL.png?raw=true)
+![Packet Tracer Topology 1](https://github.com/73rnandez/Home-Lab/blob/main/Packettracer1.png?raw=true)
+![Packet Tracer Topology 2](https://github.com/73rnandez/Home-Lab/blob/main/Packettracer2.png?raw=true)
+
+### Virtualization & Zero-Trust Access
+![Proxmox VE Dashboard](https://github.com/73rnandez/Home-Lab/blob/main/Proxmoxhome.png?raw=true)
+![Twingate Zero-Trust Dashboard](https://github.com/73rnandez/Home-Lab/blob/main/Twingate_home.png?raw=true)
+![Twingate Alias to Proxy Server](https://github.com/73rnandez/Home-Lab/blob/main/Twingate%20alise%20to%20proxy%20server.png?raw=true)
+
+### DNS, Reverse Proxy & Security
+![AdGuard Home Dashboard](https://github.com/73rnandez/Home-Lab/blob/main/Addguardhome.png?raw=true)
+![Nginx Reverse Proxy](https://github.com/73rnandez/Home-Lab/blob/main/Nginx1.png?raw=true)
+![CrowdSec Security Scan](https://github.com/73rnandez/Home-Lab/blob/main/CroedSecScan.jpg?raw=true)
+
+### Observability & Monitoring
+![Grafana Dashboard 1](https://github.com/73rnandez/Home-Lab/blob/main/Grafana1.png?raw=true)
+![Grafana Dashboard 2](https://github.com/73rnandez/Home-Lab/blob/main/Grafana2.png?raw=true)
+
+### Local AI & Media Services
+![Open WebUI Local AI](https://github.com)
+![Jellyfin Media Server](https://github.com/73rnandez/Home-Lab/blob/main/Jellyfin.png?raw=true)
 
 
 ---
