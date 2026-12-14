@@ -222,7 +222,7 @@ systemctl enable --now alloy && systemctl is-active alloy
 * [Grafana — Metrics & Alerting Overview](https://github.com/73rnandez/Home-Lab/blob/main/Grafana2.png?raw=true)
 
 ### 🤖 Self-Hosted AI & Media Services
-* [Open WebUI + Ollama (`Llama 3.1`) — Local LLM Interface](https://github.com)
+* [Open WebUI + Ollama (`Llama 3.1`) — Local LLM Interface](https://github.com/73rnandez/Home-Lab/blob/main/OpenWebUiAi.png?raw=true)
 * [Jellyfin — Self-Hosted Media Server](https://github.com/73rnandez/Home-Lab/blob/main/Jellyfin.png?raw=true)
 
 
