@@ -45,7 +45,7 @@ A compact, home lab running  **Proxmox VE** on an HP EliteDesk Mini PC paired wi
         │  • 104: H-Jellyfin (LXC)              │
         │  • 109: I-Navidrome (LXC)             │
         │  • 108: J-Openwebui-Ollama (LXC)      │
-        │         -> (Llama 3.1)                │
+        │         -> (Llama 3.2)                │
         │                                       │
         │  Network: localnetwork                │
         │  Storage: local + local-lvm           │
