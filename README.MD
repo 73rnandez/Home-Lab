@@ -197,10 +197,10 @@ systemctl enable --now alloy && systemctl is-active alloy
 
 
 ## 📸 Screenshots & Lab Build
-https://github.com/73rnandez/Home-Lab/blob/main/R2D2a.png?raw=true
-https://github.com/73rnandez/Home-Lab/blob/main/R2D2b.png?raw=true
-https://github.com/73rnandez/Home-Lab/blob/main/Proxmoxhome.png?raw=true
-https://github.com/73rnandez/Home-Lab/blob/main/Addguardhome.png?raw=true
+|https://github.com/73rnandez/Home-Lab/blob/main/R2D2a.png?raw=true|
+|https://github.com/73rnandez/Home-Lab/blob/main/R2D2b.png?raw=true|
+|https://github.com/73rnandez/Home-Lab/blob/main/Proxmoxhome.png?raw=true|
+|https://github.com/73rnandez/Home-Lab/blob/main/Addguardhome.png?raw=true|
 
 
 ---
