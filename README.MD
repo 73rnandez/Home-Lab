@@ -198,32 +198,38 @@ systemctl enable --now alloy && systemctl is-active alloy
 
 ## 📸 Screenshots & Lab Build
 
+## 📸 Screenshots & Lab Build
+
 ### 🛠️ Physical Rolling Rack Build ("R2D2")
-* [Physical Rolling Rack — Front & Side Hardware View](https://github.com/73rnandez/Home-Lab/blob/main/R2D2a.png?raw=true)
-* [Physical Rolling Rack — Rear Power Distribution & Cable Management](https://github.com/73rnandez/Home-Lab/blob/main/R2D2b.png?raw=true)
+* [Physical Rolling Rack — Front & Side Hardware View](https://github.com/73rnandez/Home-Lab/blob/main/Assets/R2D2a.png?raw=true)
+* [Physical Rolling Rack — Rear Power Distribution & Cable Management](https://github.com/73rnandez/Home-Lab/blob/main/Assets/R2D2b.png?raw=true)
 
 ### 🌐 Network Engineering (Packet Tracer & Cisco Switch)
-* [Cisco Packet Tracer — Topology & VLAN Setup](https://github.com/73rnandez/Home-Lab/blob/main/Packettracer1.png?raw=true)
-* [Cisco Packet Tracer — CLI Verification](https://github.com/73rnandez/Home-Lab/blob/main/Packettracer2.png?raw=true)
-* [Physical Cisco Switch — VLAN Segmentation (`VLAN 10` & `VLAN 20`)](https://github.com/73rnandez/Home-Lab/blob/main/Cisco%20Vlan.JPG?raw=true)
-* [Physical Cisco Switch — Spanning Tree Protocol (RSTP & Loopback Guard)](https://github.com/73rnandez/Home-Lab/blob/main/Cisco%20STP.png?raw=true)
-* [Physical Cisco Switch — Guest Wi-Fi IPv4 ACL](https://github.com/73rnandez/Home-Lab/blob/main/Cisco%20ACL.png?raw=true)
+* [Cisco IOS CLI — VLAN Prototype & Port Configuration (Part 1)](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Cisco%20CLI_.png?raw=true)
+* [Cisco IOS CLI — VLAN Prototype & Port Configuration (Part 2)](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Cisco%20CLI.png?raw=true)
+* [Physical Cisco Switch — VLAN Segmentation (`VLAN 10` & `VLAN 20`)](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Cisco%20Vlan.JPG?raw=true)
+* [Physical Cisco Switch — Spanning Tree Protocol (RSTP & Loopback Guard)](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Cisco%20STP.png?raw=true)
+* [Physical Cisco Switch — Guest Wi-Fi IPv4 ACL (Part 1)](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Cisco%20ACL.png?raw=true)
+* [Physical Cisco Switch — Guest Wi-Fi IPv4 ACL (Part 2)](https://github.com/73rnandez/Home-Lab/blob/main/Assets/cisco%20ACL_.png?raw=true)
 
 ### 🖥️ Proxmox VE & Zero Trust Networking
-* [Proxmox VE 9.2 Node Overview (`A-` through `J-` LXC Containers)](https://github.com/73rnandez/Home-Lab/blob/main/Proxmoxhome.png?raw=true)
-* [Twingate Zero Trust Network Access (ZTNA) Dashboard](https://github.com/73rnandez/Home-Lab/blob/main/Twingate_home.png?raw=true)
-* [Twingate Resource Alias Routing to Reverse Proxy](https://github.com/73rnandez/Home-Lab/blob/main/Twingate%20alise%20to%20proxy%20server.png?raw=true)
-* [AdGuard Home — Network-Wide DNS Filtering](https://github.com/73rnandez/Home-Lab/blob/main/Addguardhome.png?raw=true)
+* [Proxmox VE 9.2 Node Overview (`A-` through `J-` LXC Containers)](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Proxmox%20UI.png?raw=true)
+* [Twingate Zero Trust Network Access (ZTNA) Dashboard](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Twingate_home.png?raw=true)
+* [Twingate Resource Alias Routing to Reverse Proxy](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Twingate%20alise%20to%20proxy%20server.png?raw=true)
+* [AdGuard Home — Dashboard Overview](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Adguard_.png?raw=true)
+* [AdGuard Home — DNS Filtering & Query Logs](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Adguard%20DNS.png?raw=true)
 
 ### 🔐 Reverse Proxy, IPS & SIEM Monitoring
-* [Nginx Proxy Manager — SSL Proxy Hosts](https://github.com/73rnandez/Home-Lab/blob/main/Nginx1.png?raw=true)
-* [CrowdSec — Firewall Bouncer & Local API Metrics](https://github.com/73rnandez/Home-Lab/blob/main/CroedSecScan.jpg?raw=true)
-* [Grafana & Loki — Centralized Log Aggregation & SIEM Drilldown](https://github.com/73rnandez/Home-Lab/blob/main/Grafana1.png?raw=true)
-* [Grafana — Metrics & Alerting Overview](https://github.com/73rnandez/Home-Lab/blob/main/Grafana2.png?raw=true)
+* [Nginx Proxy Manager — SSL Proxy Hosts (Part 1)](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Nginx_procy_.png?raw=true)
+* [Nginx Proxy Manager — SSL Proxy Hosts (Part 2)](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Nginx_proxy.png?raw=true)
+* [CrowdSec — Firewall Bouncer & Local API Metrics](https://github.com/73rnandez/Home-Lab/blob/main/Assets/CroudSec__.jpg?raw=true)
+* [Loki to Grafana — Log Ingestion Pipeline](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Loki%20to%20Grafana%20.png?raw=true)
+* [Grafana — Centralized Logs Drilldown & SIEM Alerting](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Grafana__.png?raw=true)
 
-### 🤖 Self-Hosted AI & Media Services
-* [Open WebUI + Ollama (`Llama 3.1`) — Local LLM Interface](https://github.com/73rnandez/Home-Lab/blob/main/OpenWebUiAi.png?raw=true)
-* [Jellyfin — Self-Hosted Media Server](https://github.com/73rnandez/Home-Lab/blob/main/Jellyfin.png?raw=true)
+### 🏡 Smart Home, Media & Self-Hosted AI
+* [Home Assistant — Smart Home Orchestration Dashboard](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Home%20assistant.png?raw=true)
+* [Jellyfin — Self-Hosted Media Server](https://github.com/73rnandez/Home-Lab/blob/main/Assets/Jellyfin.png?raw=true)
+* [Open WebUI + Ollama (`Llama 3.1`) — Local LLM Interface](https://github.com/73rnandez/Home-Lab/blob/main/Assets/OpenWebUiAi.png?raw=true)
 
 
 
