@@ -198,8 +198,6 @@ systemctl enable --now alloy && systemctl is-active alloy
 
 ## 📸 Screenshots & Lab Build
 
-## 📸 Screenshots & Lab Build
-
 ### 🛠️ Physical Rolling Rack Build ("R2D2")
 * [Physical Rolling Rack — Front & Side Hardware View](https://github.com/73rnandez/Home-Lab/blob/main/Assets/R2D2a.png?raw=true)
 * [Physical Rolling Rack — Rear Power Distribution & Cable Management](https://github.com/73rnandez/Home-Lab/blob/main/Assets/R2D2b.png?raw=true)
